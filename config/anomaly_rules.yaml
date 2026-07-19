@@ -1,0 +1,10 @@
+detector:
+  bucket_interval_seconds: 5 # Default for eval harness, 60-300 for prod
+  window_size: 30
+  warmup_buckets: 5
+
+thresholds:
+  min_volume: 10
+  min_user_concentration: 0.5 # 50% of bookings from duplicates
+  min_resource_concentration: 0.5 # 50% of bookings for single resource
+  min_user_velocity: 5 # 5 requests per bucket by a single user

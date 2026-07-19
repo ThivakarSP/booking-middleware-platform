@@ -1,0 +1,8 @@
+domain_name: seat_booking
+unit_type: seat
+hold_duration_secs: 900
+cancellation_rule: strict_no_refunds
+capacity_mode: strict
+overbooking_tolerance_percent: 0.0
+resource_id_regex: "^[A-Z]-[0-9]+$"
+max_capacity: 1

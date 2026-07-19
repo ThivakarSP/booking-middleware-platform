@@ -1,0 +1,6 @@
+window_secs: 60
+limits:
+  global: 1000
+  per_domain: 200
+  per_ip: 50
+  per_user: 5

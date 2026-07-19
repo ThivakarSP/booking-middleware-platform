@@ -1,0 +1,8 @@
+domain_name: standing_event
+unit_type: ticket_tier
+hold_duration_secs: 1200
+cancellation_rule: strict_no_refunds
+capacity_mode: strict
+overbooking_tolerance_percent: 0.0
+resource_id_regex: "^(VIP|GENERAL|EARLYBIRD)$"
+max_capacity: 1000

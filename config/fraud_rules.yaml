@@ -1,0 +1,8 @@
+pre_filter:
+  blacklisted_users:
+    - "scammer_99"
+    - "bot_user"
+  impossible_travel_threshold: 0.1 # mins/km
+
+llm_scorer:
+  cancel_threshold: 0.8
